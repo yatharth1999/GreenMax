@@ -4,6 +4,8 @@
 
 A small macOS menu bar app that makes the green window button **maximize** a window, as on Windows, instead of sending it to full screen.
 
+<p align="center"><img src="assets/demo.gif" width="800" alt="Animation: without GreenMax the green button takes over the whole screen; with GreenMax the window fills the screen, another app opens on top, and a second click restores it"></p>
+
 ## What it does
 
 - **Click the green button:** the window fills the screen. The menu bar and Dock stay visible, and other apps can open on top.
